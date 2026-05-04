@@ -1,0 +1,9 @@
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+newspaper3k>=0.2.8
+youtube-transcript-api>=0.6.0
+langdetect>=1.0.9
+biopython>=1.80
+trafilatura>=1.4.0
+feedparser>=6.0.0
